@@ -1,0 +1,17 @@
+﻿== Window ==
+cutoff_utc,2026-12-15T00:20:49
+generated_utc,2026-12-16T00:20:49
+total_changes,2
+
+== Transitions ==
+prev_status,new_status,count,label
+active,inactive,2,stopped running
+
+== TikTok removals - by candidate ==
+candidate,party,removed_count
+Αντωνή Αντώνης,ΕΔΕΚ,1
+
+== TikTok removals - by party ==
+party,removed_count
+Νέα Δυναμική,1
+ΕΔΕΚ,1
